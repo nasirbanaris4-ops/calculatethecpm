@@ -53,7 +53,7 @@ for (const file of fs.readdirSync('.').filter(file => file.endsWith('.html'))) {
  fs.writeFileSync(file, html);
 }
 let sitemap = fs.readFileSync('sitemap.xml', 'utf8');
-if (!sitemap.includes('/about.html')) sitemap = sitemap.replace('</urlset>', '  <url><loc>https://calculatethecpm.net/about.html</loc></url>\n</urlset>');
+if (!sitemap.includes('/about</loc>')) sitemap = sitemap.replace('</urlset>', '  <url><loc>https://calculatethecpm.net/about</loc></url>\n</urlset>');
 fs.writeFileSync('sitemap.xml', sitemap);
 console.log('Unified support pages; configured support email and Web3Forms contact form.');
 

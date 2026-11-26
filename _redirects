@@ -9,16 +9,26 @@
 /blog/ /blog 301
 /contact.html /contact 301
 /contact/ /contact 301
+/cpa-calculator.html /cpa-calculator 301
+/cpa-calculator/ /cpa-calculator 301
 /cpc-calculator.html /cpc-calculator 301
 /cpc-calculator/ /cpc-calculator 301
+/cpl-calculator.html /cpl-calculator 301
+/cpl-calculator/ /cpl-calculator 301
+/cpm-formula-excel-google-sheets.html /cpm-formula-excel-google-sheets 301
+/cpm-formula-excel-google-sheets/ /cpm-formula-excel-google-sheets 301
 /cpm-to-cpc-calculator.html /cpm-to-cpc-calculator 301
 /cpm-to-cpc-calculator/ /cpm-to-cpc-calculator 301
 /cpm-vs-cpc-vs-cpa.html /cpm-vs-cpc-vs-cpa 301
 /cpm-vs-cpc-vs-cpa/ /cpm-vs-cpc-vs-cpa 301
 /cpm-vs-ecpm.html /cpm-vs-ecpm 301
 /cpm-vs-ecpm/ /cpm-vs-ecpm 301
+/cpv-calculator.html /cpv-calculator 301
+/cpv-calculator/ /cpv-calculator 301
 /ctr-calculator.html /ctr-calculator 301
 /ctr-calculator/ /ctr-calculator 301
+/ctv-ott-cpm.html /ctv-ott-cpm 301
+/ctv-ott-cpm/ /ctv-ott-cpm 301
 /ecpm-calculator.html /ecpm-calculator 301
 /ecpm-calculator/ /ecpm-calculator 301
 /facebook-ads-cpm-calculator.html /facebook-ads-cpm-calculator 301
@@ -28,35 +38,17 @@
 /index.html / 301
 /privacy.html /privacy 301
 /privacy/ /privacy 301
+/reach-frequency-calculator.html /reach-frequency-calculator 301
+/reach-frequency-calculator/ /reach-frequency-calculator 301
 /roas-calculator.html /roas-calculator 301
 /roas-calculator/ /roas-calculator 301
+/sitemap.html /sitemap 301
+/sitemap/ /sitemap 301
 /terms.html /terms 301
 /terms/ /terms 301
 /tiktok-cpm-calculator.html /tiktok-cpm-calculator 301
 /tiktok-cpm-calculator/ /tiktok-cpm-calculator 301
-/youtube-cpm-calculator.html /youtube-cpm-calculator 301
-/youtube-cpm-calculator/ /youtube-cpm-calculator 301
-
-# Additional canonical redirects
-/cpm-formula-excel-google-sheets.html /cpm-formula-excel-google-sheets 301
-/cpm-formula-excel-google-sheets/ /cpm-formula-excel-google-sheets 301
-
-/cpv-calculator.html /cpv-calculator 301
-/cpv-calculator/ /cpv-calculator 301
-
-/ctv-ott-cpm.html /ctv-ott-cpm 301
-/ctv-ott-cpm/ /ctv-ott-cpm 301
-
 /what-is-a-good-cpm.html /what-is-a-good-cpm 301
 /what-is-a-good-cpm/ /what-is-a-good-cpm 301
-
-/sitemap.html /sitemap 301
-/sitemap/ /sitemap 301
-
-# Recently added calculator pages
-/cpa-calculator.html /cpa-calculator 301
-/cpa-calculator/ /cpa-calculator 301
-/cpl-calculator.html /cpl-calculator 301
-/cpl-calculator/ /cpl-calculator 301
-/reach-frequency-calculator.html /reach-frequency-calculator 301
-/reach-frequency-calculator/ /reach-frequency-calculator 301
+/youtube-cpm-calculator.html /youtube-cpm-calculator 301
+/youtube-cpm-calculator/ /youtube-cpm-calculator 301

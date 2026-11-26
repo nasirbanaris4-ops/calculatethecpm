@@ -1,7 +1,7 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const base='https://calculatethecpm.net';
 const urls=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]);
-const expected=fs.readdirSync('.').filter(f=>f.endsWith('.html')&&f!=='404.html').map(f=>base+(f==='index.html'?'/':'/'+f.replace(/\.html$/,'')));
+const expected=fs.readdirSync('.').filter(f=>f.endsWith('.html')&&f!=='404.html'&&f!=='sitemap.html').map(f=>base+(f==='index.html'?'/':'/'+f.replace(/\.html$/,'')));
 assert.deepEqual([...urls].sort(),expected.sort());assert.equal(new Set(urls).size,expected.length);
 const titles=new Set(),descriptions=new Set();let checks=0;
 for(const url of urls){
@@ -15,7 +15,7 @@ for(const url of urls){
  assert.ok(!/(?:href|content)="https:\/\/calculatethecpm\.net\/[^" ]+\.html/.test(html));checks++;
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
   const data=JSON.parse(m[1]);for(const item of (Array.isArray(data)?data:[data])){
-   if(item.url)assert.equal(item.url,url);
+   if(item.url&&item['@type']!=='Organization')assert.equal(item.url,url);
    if(item['@type']==='FAQPage')for(const question of item.mainEntity){
     const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
     assert.ok(html.includes(escape(question.name)));assert.ok(html.includes(escape(question.acceptedAnswer.text)));checks++;

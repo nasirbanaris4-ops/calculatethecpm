@@ -1,7 +1,7 @@
 // Cloudflare Pages serves HTML at extensionless URLs. Keep all discovery signals aligned.
 const fs = require('node:fs');
 const base = 'https://calculatethecpm.net';
-const files = fs.readdirSync('.').filter(file => file.endsWith('.html') && file !== '404.html');
+const files = fs.readdirSync('.').filter(file => file.endsWith('.html') && file !== '404.html' && file !== 'sitemap.html');
 for (const file of files) {
  let html = fs.readFileSync(file, 'utf8');
  html = html.replace(/<link rel="icon"[^>]*>/g, '<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">');
@@ -12,8 +12,8 @@ for (const file of files) {
  }
  fs.writeFileSync(file, html);
 }
-const urls = files.map(file => base + (file === 'index.html' ? '/' : '/' + file.replace(/\.html$/, '')));
-fs.writeFileSync('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(url => '  <url><loc>' + url + '</loc></url>').join('\n') + '\n</urlset>\n');
+const urls = files.map(file => ({loc: base + (file === 'index.html' ? '/' : '/' + file.replace(/\.html$/, '')), lastmod: new Date(fs.statSync(file).mtimeMs).toISOString().slice(0, 10)}));
+fs.writeFileSync('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(u => '  <url><loc>' + u.loc + '</loc><lastmod>' + u.lastmod + '</lastmod></url>').join('\n') + '\n</urlset>\n');
 fs.writeFileSync('robots.txt', 'User-agent: *\nAllow: /\n\nSitemap: https://calculatethecpm.net/sitemap.xml\n');
 console.log(`Aligned canonical, schema, social and internal URLs; generated ${urls.length} canonical sitemap entries.`);
 require('./apply-analytics.cjs');
