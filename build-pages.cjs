@@ -66,13 +66,13 @@ for(const p of pages){
 <div class="result" aria-live="polite" aria-atomic="true"><div class="eyebrow" id="output-title">${esc(fields.find(f=>f[0]===target)[1])}</div><output id="output-value">—</output><p>Calculated from your inputs</p><div class="breakdown" id="output-breakdown">Enter the two known values to see the calculation.</div></div></div>
 </form><noscript><p>This interactive calculator requires JavaScript. You can still use the formula and examples below.</p></noscript>
 <section class="answer"><h2>${p.type==='conversion'?'How do you convert CPM to CPC?':'What is '+esc(p.name.replace(' Calculator',''))+'?'}</h2><p>${esc(p.answer)}</p></section>
-<article><section><h2>${esc(p.name.replace(' Calculator',''))} formula and example</h2><div class="formula">${esc(p.formula)}</div><h3>Worked example</h3><p>${esc(p.example)}</p><p class="note">These figures illustrate the arithmetic. They are not market averages or guaranteed campaign results. Volume forecasts can contain fractions; actual clicks and impressions are whole counts.</p></section>
+<article><section><h2>${esc(p.name.replace(' Calculator',''))} formula and example</h2><div class="formula">${esc(p.formula)}</div><h3>Worked example</h3><p>${esc(p.example)}</p></section>
 <section><h2>How to use this calculator</h2><ol>${howtos[p.file].map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p>Blank inputs produce no result. Negative values and division by zero produce a clear message. Calculations run in your browser without an account.</p></section>
 <section><h2>${esc(p.specialTitle)}</h2><p>${esc(p.special)}</p>${p.source?`<p>Reference: <a href="${p.source[1]}">${esc(p.source[0])}</a>.</p>`:''}</section>
 
 <section><h2>Frequently asked questions</h2>${faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
 <section><h2>Related advertising calculators</h2><div class="related">${related[p.file].map(([n,u])=>`<a href="${u}">${esc(n)}</a>`).join('')}</div></section>
-<section><h2>Calculation method</h2><p>This tool applies the formula shown above to the values you enter. Results are rounded for display, with up to four decimal places. Estimates assume the supplied rates stay constant; they do not model auction changes, fees, or future performance.</p><p class="note">Formula and content reviewed: <time datetime="2026-10-28">October 28, 2026</time>. For a calculation issue, <a href="/contact.html">contact us</a> with the metric and example inputs.</p></section></article></main>
+<section><h2>Calculation method</h2><p>This tool applies the formula shown above to the values you enter. Results are rounded for display, with up to four decimal places. Estimates assume the supplied rates stay constant; they do not model auction changes, fees, or future performance.</p></section></article></main>
 <footer><div class="footer-inner"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/contact.html">Contact</a><p>© 2026 CalculateTheCPM. Independent tools; not affiliated with the advertising platforms mentioned.</p></div></footer></body></html>
 `;
  fs.writeFileSync(p.file,html);
