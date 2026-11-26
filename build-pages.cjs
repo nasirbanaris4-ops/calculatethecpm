@@ -24,6 +24,18 @@ const howtos={
  'roas-calculator.html':['Pick what to solve for: ROAS, attributed revenue, or ad spend.','Enter the other two values from the same campaign and attribution window, entering ROAS as a multiple (4 means 4x).','Read the ROAS and remember it measures revenue return, not profit: costs and refunds are not included.'],
  'cpm-to-cpc-calculator.html':['Pick what to solve for: CPC, CPM, or CTR.','Enter the other two values for the same traffic, entering CTR as a percentage (2 means 2%).','Read the converted CPC and confirm it describes the same traffic before using it as a bid.']
 };
+const related={
+ 'index.html':[['YouTube CPM Calculator','/youtube-cpm-calculator'],['TikTok CPM Calculator','/tiktok-cpm-calculator'],['Facebook Ads CPM Calculator','/facebook-ads-cpm-calculator'],['Google Ads CPM Calculator','/google-ads-cpm-calculator'],['eCPM Calculator','/ecpm-calculator'],['CPM to CPC Calculator','/cpm-to-cpc-calculator']],
+ 'youtube-cpm-calculator.html':[['CPM Calculator','/'],['TikTok CPM Calculator','/tiktok-cpm-calculator'],['CPV Calculator','/cpv-calculator'],['Google Ads CPM Calculator','/google-ads-cpm-calculator'],['eCPM Calculator','/ecpm-calculator']],
+ 'tiktok-cpm-calculator.html':[['CPM Calculator','/'],['YouTube CPM Calculator','/youtube-cpm-calculator'],['CPV Calculator','/cpv-calculator'],['Facebook Ads CPM Calculator','/facebook-ads-cpm-calculator'],['eCPM Calculator','/ecpm-calculator']],
+ 'facebook-ads-cpm-calculator.html':[['CPM Calculator','/'],['TikTok CPM Calculator','/tiktok-cpm-calculator'],['Google Ads CPM Calculator','/google-ads-cpm-calculator'],['CPC Calculator','/cpc-calculator'],['CTR Calculator','/ctr-calculator']],
+ 'google-ads-cpm-calculator.html':[['CPM Calculator','/'],['YouTube CPM Calculator','/youtube-cpm-calculator'],['CPC Calculator','/cpc-calculator'],['CTR Calculator','/ctr-calculator'],['eCPM Calculator','/ecpm-calculator']],
+ 'cpc-calculator.html':[['CPM Calculator','/'],['CPM to CPC Calculator','/cpm-to-cpc-calculator'],['CTR Calculator','/ctr-calculator'],['CPA Calculator','/cpa-calculator'],['CPL Calculator','/cpl-calculator']],
+ 'ctr-calculator.html':[['CPM Calculator','/'],['CPC Calculator','/cpc-calculator'],['CPM to CPC Calculator','/cpm-to-cpc-calculator'],['eCPM Calculator','/ecpm-calculator']],
+ 'ecpm-calculator.html':[['CPM Calculator','/'],['CPM to CPC Calculator','/cpm-to-cpc-calculator'],['CTR Calculator','/ctr-calculator'],['CPV Calculator','/cpv-calculator'],['ROAS Calculator','/roas-calculator'],['Reach & Frequency Calculator','/reach-frequency-calculator']],
+ 'roas-calculator.html':[['CPM Calculator','/'],['CPC Calculator','/cpc-calculator'],['CPA Calculator','/cpa-calculator'],['CPL Calculator','/cpl-calculator'],['CTR Calculator','/ctr-calculator']],
+ 'cpm-to-cpc-calculator.html':[['CPM Calculator','/'],['CPC Calculator','/cpc-calculator'],['CTR Calculator','/ctr-calculator'],['eCPM Calculator','/ecpm-calculator']]
+};
 const definitions={cpm:[['spend','Ad spend','800'],['impressions','Ad impressions','160000'],['rate','CPM','5']],ecpm:[['revenue','Ad revenue','1200'],['impressions','Ad impressions','300000'],['rate','eCPM','4']],cpc:[['spend','Ad spend','500'],['clicks','Clicks','250'],['rate','CPC','2']],ctr:[['clicks','Clicks','500'],['impressions','Ad impressions','25000'],['rate','CTR (%)','2']],roas:[['revenue','Attributed revenue','2000'],['spend','Ad spend','500'],['rate','ROAS (multiple)','4']],conversion:[['cpc','CPC','0.5'],['ctr','CTR (%)','2'],['cpm','CPM','10']]};
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const url=p=>base+(p.file==='index.html'?'/':'/'+p.file);
@@ -44,7 +56,7 @@ for(const p of pages){
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(p.name)}"><meta name="twitter:description" content="${esc(p.description)}"><meta name="twitter:image" content="${base}/calculatethecpm%20thumbnail.webp">
 <script type="application/ld+json">${JSON.stringify(schema)}</script><script src="/script.js?v=3" defer></script>
 </head><body><a class="skip" href="#main">Skip to calculator</a>
-<header><div class="header-inner"><a class="brand" href="/"><img class="brand-logo" src="/favicon.png" width="36" height="36" alt="">CalculateTheCPM.net</a><nav aria-label="Advertising calculators">${pages.map(n=>`<a href="${n.file==='index.html'?'/':'/'+n.file}"${n.file===p.file?' aria-current="page"':''}>${esc(n.name.replace(' Calculator',''))}</a>`).join('')}</nav></div></header>
+<header><div class="header-inner"><a class="brand" href="/"><img class="brand-logo" src="/favicon.png" width="36" height="36" alt="">CalculateTheCPM.net</a><nav aria-label="Advertising calculators">${pages.map(n=>`<a href="${n.file==='index.html'?'/':'/'+n.file}"${n.file===p.file?' aria-current="page"':''}>${esc(n.name.replace(' Calculator',''))}</a>`).join('')}<a href="/cpa-calculator">CPA</a><a href="/cpv-calculator">CPV</a><a href="/cpl-calculator">CPL</a><a href="/reach-frequency-calculator">Reach &amp; Frequency</a></nav></div></header>
 <main id="main"><section class="hero"><div class="eyebrow">Free advertising tools</div><h1>${esc(p.name)}</h1><p>${esc(p.description)}</p></section>
 <form id="calculator" class="calculator" data-metric="${p.type}" novalidate aria-label="${esc(p.name)}">
 <div class="controls"><label for="solve-for">Calculate<select id="solve-for">${fields.map(([id,label])=>`<option value="${id}"${id===target?' selected':''}>${esc(label)}</option>`).join('')}</select></label>
@@ -59,7 +71,7 @@ for(const p of pages){
 <section><h2>${esc(p.specialTitle)}</h2><p>${esc(p.special)}</p>${p.source?`<p>Reference: <a href="${p.source[1]}">${esc(p.source[0])}</a>.</p>`:''}</section>
 
 <section><h2>Frequently asked questions</h2>${faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
-<section><h2>Related advertising calculators</h2><div class="related">${pages.filter(n=>n!==p).map(n=>`<a href="${n.file==='index.html'?'/':'/'+n.file}">${esc(n.name)}</a>`).join('')}</div></section>
+<section><h2>Related advertising calculators</h2><div class="related">${related[p.file].map(([n,u])=>`<a href="${u}">${esc(n)}</a>`).join('')}</div></section>
 <section><h2>Calculation method</h2><p>This tool applies the formula shown above to the values you enter. Results are rounded for display, with up to four decimal places. Estimates assume the supplied rates stay constant; they do not model auction changes, fees, or future performance.</p><p class="note">Formula and content reviewed: <time datetime="2026-10-28">October 28, 2026</time>. For a calculation issue, <a href="/contact.html">contact us</a> with the metric and example inputs.</p></section></article></main>
 <footer><div class="footer-inner"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/contact.html">Contact</a><p>© 2026 CalculateTheCPM. Independent tools; not affiliated with the advertising platforms mentioned.</p></div></footer></body></html>
 `;
