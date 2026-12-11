@@ -36,12 +36,119 @@ const related={
  'roas-calculator.html':[['CPM Calculator','/'],['CPC Calculator','/cpc-calculator'],['CPA Calculator','/cpa-calculator'],['CPL Calculator','/cpl-calculator'],['CTR Calculator','/ctr-calculator']],
  'cpm-to-cpc-calculator.html':[['CPM Calculator','/'],['CPC Calculator','/cpc-calculator'],['CTR Calculator','/ctr-calculator'],['eCPM Calculator','/ecpm-calculator']]
 };
+const benchmarks={
+ 'index.html':{title:'CPM benchmarks by platform',intro:'Published CPM benchmarks come from different samples, countries and date ranges. Compare figures from one source against each other, and treat cross-source comparisons as approximate.',rows:[
+  ['Meta (Facebook and Instagram)','$8.32','Gupta Media CPM Tracker, 2025 annual average, all advertisers','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['TikTok','$4.09','Gupta Media CPM Tracker, 2025 annual average','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['YouTube','$7.05','Gupta Media CPM Tracker, 2025 annual average','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['Snapchat','$8.78','Gupta Media CPM Tracker, 2025 annual average','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['Pinterest','$4.74','Gupta Media CPM Tracker, 2025 annual average','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['Meta median CPM','$14.19, up 20% year on year','Triple Whale 2025, about 35,000 ecommerce brands','https://influee.co/blog/facebook-ads-benchmarks','2025'],
+  ['Google Display CPM','$2.54','Pixis 2025, $996M spend, 100 consumer brands','https://worqd.com/insights/how-much-does-google-ads-pay-per-1000-views','Jan 2024–Feb 2025']],
+  note:'Our guide <a href="/what-is-a-good-cpm">What Is a Good CPM?</a> carries the full benchmark tables by channel and region.'},
+ 'youtube-cpm-calculator.html':{title:'YouTube CPM benchmarks by country',intro:'YouTube CPM varies far more by country than by format. The figures below are advertiser CPMs from one measured panel, not creator earnings.',rows:[
+  ['United States','$14.67','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['Australia','$13.30','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['Canada','$9.93','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['Germany','$9.79','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['United Kingdom','$8.91','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['Japan','$5.68','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['India','$0.74','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['Pakistan','$0.53','AIR Media-Tech, 3,000+ channels','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','Jun 2025'],
+  ['YouTube average CPM, 2025','$7.05','Gupta Media CPM Tracker','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['Typical creator RPM','about $2.30 per 1,000 long-form views','AIR Media-Tech, 300 channels; Education & Science median RPM $10.22, Kids & Teens $0.33','https://air.io/en/monetization/how-much-can-creators-make-with-adsense','May 2025–May 2026']],
+  note:'Niche CPM tables published by calculator sites (for example Finance $15–$30, Gaming $2–$6) are unsourced compilations. Treat them as directional only, not measured data.'},
+ 'tiktok-cpm-calculator.html':{title:'TikTok CPM benchmarks',intro:'TikTok CPM moves sharply by quarter, and averages and medians describe different things. Use figures from one source when comparing formats.',rows:[
+  ['TikTok average CPM, 2025','$4.09','Gupta Media CPM Tracker','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['TikTok average CPM, Dec 2025','$2.84','Gupta Media CPM Tracker','https://www.guptamedia.com/social-media-ads-cost','Dec 2025'],
+  ['TikTok median CPM','$8.00, up from $6.50 in early 2025','ttcalculator.net, $800M+ annual spend','https://ttcalculator.net/learn/tiktok-advertising-rates-benchmarks/','Jan 2025–Jan 2026'],
+  ['In-Feed Ads CPM','$6.50–$10.00','ttcalculator.net','https://ttcalculator.net/learn/tiktok-advertising-rates-benchmarks/','Jan 2025–Jan 2026'],
+  ['Spark Ads CPM','$5.00–$8.00','ttcalculator.net','https://ttcalculator.net/learn/tiktok-advertising-rates-benchmarks/','Jan 2025–Jan 2026'],
+  ['TopView CPM','$15.00–$25.00','ttcalculator.net','https://ttcalculator.net/learn/tiktok-advertising-rates-benchmarks/','Jan 2025–Jan 2026'],
+  ['TikTok CPM, DTC advertisers','$13.26, up 16% year on year','Triple Whale 2025, reported by Influee','https://influee.co/blog/tiktok-cpm','2025']],
+  note:'Sources disagree on Spark Ads versus In-Feed Ads: some put Spark cheaper, while Digital Applied (Q1 2026) puts Spark at a 29% CPM premium ($11.85 vs $9.16) with higher CTR. The gap comes from different samples and definitions, so compare within one source.'},
+ 'facebook-ads-cpm-calculator.html':{title:'Meta CPM benchmarks',intro:'Meta benchmarks span a wide range because the samples differ: all-advertiser averages, account medians and ecommerce panels measure different populations.',rows:[
+  ['Meta average CPM, 2025','$8.32','Gupta Media CPM Tracker, all advertisers','https://www.guptamedia.com/social-media-ads-cost','2025'],
+  ['Meta CPM, Dec 2025','$10.02','Gupta Media CPM Tracker','https://www.guptamedia.com/social-media-ads-cost','Dec 2025'],
+  ['Meta median CPM','$14.19, up 20.03% year on year','Triple Whale 2025, about 35,000 brands','https://influee.co/blog/facebook-ads-benchmarks','2025'],
+  ['Meta median CPM (Databox)','$7.26','Databox Benchmark Groups; cheapest quarter under $3.67, most expensive over $13.03','https://www.ad-stack.ai/blog/what-is-a-good-cpm-2026/','Updated 24 Nov 2026'],
+  ['Meta CPM, B2B advertisers','$15.50 on Facebook, $18.25 on Instagram','Metadata 2025 B2B benchmark, 153 B2B advertisers','https://prooflytics.io/blog/cpm-benchmarks-by-platform','2025'],
+  ['Meta median CPA','$38.19','Triple Whale 2025','https://influee.co/blog/facebook-ads-benchmarks','2025'],
+  ['Meta median CPL, lead campaigns','$27.66','WordStream 2025, US','https://adsuploader.com/blog/facebook-ads-cost','Apr 2024–Jun 2025']],
+  note:'An average and a median describe different things: the $14.19 Triple Whale average and the $7.26 Databox median come from different advertiser samples. Compare your CPM with the sample closest to your industry and objective.'},
+ 'google-ads-cpm-calculator.html':{title:'Google Ads CPM benchmarks',intro:'Search and display CPMs are not directly comparable: search CTR is far higher, so the same spend buys far fewer search impressions.',rows:[
+  ['Google Display CPM','$2.54','Pixis 2025, $996M spend','https://worqd.com/insights/how-much-does-google-ads-pay-per-1000-views','Jan 2024–Feb 2025'],
+  ['Google Display CPM','$3.12','Compiled from WordStream and others, reported by Rudys.ai','https://rudys.ai/google-ads-benchmarks/','Updated Feb 2026'],
+  ['All-Google average CPM','$11.12','Pixis 2025','https://worqd.com/insights/how-much-does-google-ads-pay-per-1000-views','Jan 2024–Feb 2025'],
+  ['Median CPM, all Google Ads formats','$12.79, up about 10% year on year','Triple Whale 2025, ecommerce-heavy panel','https://www.ilearnlot.com/pay-per-click-advertising-cost/2882474/','2025'],
+  ['Highest display CPM by industry','$35.07 (Healthcare)','Pixis 2025','https://rudys.ai/google-ads-benchmarks/','2025'],
+  ['Google Search average CPC','$5.26','WordStream 2025, 16,000+ US search campaigns','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Search average CTR','6.66%','WordStream 2025','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025']]},
+ 'cpc-calculator.html':{title:'CPC benchmarks by channel',intro:'CPC benchmarks only make sense within one channel and industry. Search clicks cost far more than display or social clicks because the intent is higher.',rows:[
+  ['Google Search average CPC','$5.26','WordStream 2025, 16,000+ US campaigns','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Search CPC, Attorneys & Legal','$8.58','WordStream 2025','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Search CPC, Finance & Insurance','$3.46','WordStream 2025','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Search CPC, Arts & Entertainment','$1.60','WordStream 2025','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Display average CPC','$0.63','WordStream, reported by Uproas','https://www.uproas.io/blog/google-ads-cost','2025'],
+  ['Facebook traffic CPC (median)','$0.70','WordStream 2025, US','https://adsuploader.com/blog/facebook-ads-cost','Apr 2024–Jun 2025'],
+  ['Facebook lead-objective CPC','$1.92','WordStream 2025, US','https://adsuploader.com/blog/facebook-ads-cost','Apr 2024–Jun 2025'],
+  ['TikTok CPC','$0.30–$1.50 (median about $0.80)','AdKit benchmarks, reported by PassiveBook','https://passivebook.com/ads/costs/','Oct 2026'],
+  ['LinkedIn CPC','$5.40 (all clicks)','AdKit benchmarks, reported by PassiveBook','https://passivebook.com/ads/costs/','Oct 2026']]},
+ 'ctr-calculator.html':{title:'CTR benchmarks by channel',intro:'CTR benchmarks only make sense with one click definition. Link clicks and all clicks give different rates on the same campaign.',rows:[
+  ['Google Search average CTR','6.66%','WordStream 2025, 16,000+ US campaigns','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Search CTR, Arts & Entertainment','13.10%','WordStream 2025','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Display average CTR','0.46%','WordStream, reported by FoundryCRO','https://foundrycro.com/blog/ctr-benchmarks-by-ad-type-2026/','2025'],
+  ['Meta overall CTR','2.19%','Triple Whale 2025','https://influee.co/blog/facebook-ads-benchmarks','2025'],
+  ['Facebook Feed CTR','1.11%','WordStream, reported by FoundryCRO','https://foundrycro.com/blog/ctr-benchmarks-by-ad-type-2026/','2025'],
+  ['TikTok overall CTR','1.77%','Triple Whale 2025','https://influee.co/blog/tiktok-cpm','2025'],
+  ['TikTok In-Feed vs Spark Ads CTR','1.0% vs 2.4%','Digital Applied Q1 2026','https://www.enrichlabs.ai/blog/tiktok-spark-ads-complete-guide-2026','Q1 2026'],
+  ['LinkedIn Sponsored Content CTR','0.44–0.65%','Compiled benchmarks, reported by SiteTracking','https://sitetracking.io/click-through-rate-benchmarks/','2026']]},
+ 'ecpm-calculator.html':{title:'eCPM benchmarks by ad format',intro:'Most eCPM benchmarks come from ad-network and vendor guides with small or undisclosed samples. Treat them as ranges, not exact targets.',rows:[
+  ['Rewarded video, Android Tier 1','$9.00–$14.50','RevenueByAdApp 2026 guide','https://www.revenuebyadapp.com/guides/mobile-ad-ecpm-benchmarks','Updated 1 Oct 2026'],
+  ['Interstitial, Android Tier 1','$6.00–$9.80','RevenueByAdApp 2026 guide','https://www.revenuebyadapp.com/guides/mobile-ad-ecpm-benchmarks','Updated 1 Oct 2026'],
+  ['Banner, Android Tier 1','$0.65–$1.10','RevenueByAdApp 2026 guide','https://www.revenuebyadapp.com/guides/mobile-ad-ecpm-benchmarks','Updated 1 Oct 2026'],
+  ['Rewarded video, North America','$13.90 iOS / $9.20 Android','Appodeal 2025 eCPM report','https://apptenium.com/guides/ecpm-benchmarks-apps','2025'],
+  ['Rewarded video, Europe','$8.80 iOS / $5.10 Android','Appodeal 2025 eCPM report','https://apptenium.com/guides/ecpm-benchmarks-apps','2025'],
+  ['Rewarded video, Latin America','$3.75 iOS / $1.90 Android','Appodeal 2025 eCPM report','https://apptenium.com/guides/ecpm-benchmarks-apps','2025'],
+  ['AdMob rewarded video, Tier 1','$15.00–$30.00','Playwire AdMob eCPM benchmarks','https://www.playwire.com/blog/admob-ecpm-benchmarks-what-publishers-should-expect','2025'],
+  ['AdMob banner, Tier 1','$0.50–$1.50','Playwire AdMob eCPM benchmarks','https://www.playwire.com/blog/admob-ecpm-benchmarks-what-publishers-should-expect','2025']]},
+ 'roas-calculator.html':{title:'ROAS benchmarks',intro:'ROAS benchmarks are platform-reported figures: revenue attributed by the platform divided by platform spend. They run higher than incrementality-tested ROAS.',rows:[
+  ['Blended ecommerce ROAS, 2025','2.87x (down 4% year on year)','Triple Whale 2025, about 35,000 brands','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Google Ads ROAS','3.52x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Meta ROAS','1.86x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['TikTok ROAS','1.41x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Google Search ROAS','5.17x (range 2.24–11.09)','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Google Shopping ROAS','2.88x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Performance Max ROAS','2.57x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Blended ROAS, Home & Garden','6.70x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025'],
+  ['Blended ROAS, Health & Wellness','2.30x','Triple Whale 2025','https://rule1.ai/articles/roas-benchmarks','2025']],
+  note:'Platform-reported ROAS over-attributes revenue by roughly 20–50% compared with incrementality testing. The Meta median is a 1.86x–2.19x band across sources, not one number.'},
+ 'cpm-to-cpc-calculator.html':{title:'CPM, CPC and CTR together',intro:'There is no standalone benchmark dataset for CPM-to-CPC conversion. The useful check is whether the formula reproduces a publisher own numbers.',rows:[
+  ['Formula check, Meta','$10.02 CPM at 1.18% link CTR = $0.85 cost per link click','Gupta Media tracker, Dec 2025; the formula reproduces the published figure','https://www.ad-stack.ai/blog/what-is-a-good-cpm-2026/','Dec 2025'],
+  ['Formula check, TikTok','$2.84 CPM at 2.02% CTR = $0.14 cost per link click','Gupta Media tracker, Dec 2025','https://www.ad-stack.ai/blog/what-is-a-good-cpm-2026/','Dec 2025'],
+  ['Google Search, derived effective CPM','about $350','Derived from WordStream 2025: $5.26 CPC at 6.66% CTR; labelled derived, not published','https://www.wordstream.com/blog/2025-google-ads-benchmarks','Apr 2024–Mar 2025'],
+  ['Google Display effective CPM','$2.54','Pixis 2025','https://worqd.com/insights/how-much-does-google-ads-pay-per-1000-views','Jan 2024–Feb 2025'],
+  ['Meta, modelled ranges','CPM $12–$25, CTR 1.2–2.5%, CPC $0.70–$1.80','Zaremsky cross-metric model, 2026; labelled modelled, not measured','https://alexzaremsky.com/tools/cpc-cpm-cpa-calculator/','2026'],
+  ['LinkedIn, modelled ranges','CPM $45–$110, CTR 0.5–1.0%, CPC $5.50–$14.00','Zaremsky cross-metric model, 2026; labelled modelled, not measured','https://alexzaremsky.com/tools/cpc-cpm-cpa-calculator/','2026']]}
+};
+const benchFaq={
+ 'index.html':[['Where do these CPM benchmarks come from?','Each figure names its source and period in the table above. They come from different samples: one agency client campaigns, one 35,000-brand panel, one $996M spend dataset. That is why the same platform shows different values across sources.'],['Why do CPM benchmarks disagree with each other?','Because the samples differ. An all-advertiser average, a median across accounts, and an ecommerce-only panel measure different populations. Compare your CPM with the sample closest to your industry, country and objective.']],
+ 'youtube-cpm-calculator.html':[['What is a good YouTube CPM?','It depends on country and niche. In the AIR Media-Tech panel (June 2025) the US averaged $14.67, the UK $8.91 and India $0.74. Finance and business niches sit far above gaming and music, but published niche tables are unsourced compilations, so treat them as directional.'],['Why is RPM lower than CPM?','CPM is what advertisers pay per 1,000 ad impressions. RPM is what a creator keeps per 1,000 video views after revenue sharing, and it is divided by all views, not only monetized playbacks. That is why a typical channel RPM is about $2.30 while advertiser CPMs are far higher.']],
+ 'tiktok-cpm-calculator.html':[['Are Spark Ads cheaper than In-Feed Ads?','Sources disagree. ttcalculator.net puts Spark Ads at $5.00–$8.00 against In-Feed at $6.50–$10.00, while Digital Applied (Q1 2026) puts Spark at a 29% CPM premium ($11.85 vs $9.16) with higher CTR and conversion rate. Compare them on cost per result, not CPM alone.'],['What is a good TikTok CPM?','The Gupta Media tracker averaged $4.09 for 2025, while ttcalculator.net reports a median of $8.00. An average and a median describe different things, and TikTok CPMs also move sharply by quarter: December 2025 averaged $2.84.']],
+ 'facebook-ads-cpm-calculator.html':[['What is a good Facebook CPM?','There is no single figure. Databox reports a median of $7.26 across Facebook Ads accounts, while Triple Whale reports a $14.19 average for ecommerce brands in 2025. Your industry matters more than the headline number: Health & Wellness averaged $20.70, Automotive $10.01.'],['Why is my Meta CPM higher than the benchmark?','Audience and industry move CPM more than the platform does. B2B advertisers averaged $15.50 on Facebook and $18.25 on Instagram in 2025, against an $8.32 all-advertiser average. Narrow, competitive audiences cost more per 1,000 impressions.']],
+ 'google-ads-cpm-calculator.html':[['Why is Search CPM so much higher than Display CPM?','Because search CTR is far higher. At a $5.26 average CPC and 6.66% average CTR (WordStream 2025), the implied search CPM is about $350, against a $2.54 display CPM. Search buys fewer, higher-intent impressions.'],['What is a good Google Ads CPM?','For display, Pixis 2025 measured $2.54 and a compiled benchmark put it at $3.12. Across all Google Ads formats the median was $12.79 in 2025. Judge display and search separately: they buy different attention.']],
+ 'cpc-calculator.html':[['What is a good CPC?','It depends on channel and industry. Google Search averaged $5.26 in 2025 (Attorneys $8.58, Arts & Entertainment $1.60), while Google Display averaged $0.63. A CPC is only good relative to what each click is worth to you.'],['Why is LinkedIn CPC so much higher than TikTok?','LinkedIn averaged $5.40 per click against about $0.80 for TikTok (AdKit, October 2026). LinkedIn sells a narrow professional audience, so each click costs more; TikTok sells broad, low-cost reach.']],
+ 'ctr-calculator.html':[['What is a good CTR?','It depends on the channel. Google Search averaged 6.66% in 2025, Meta 2.19%, TikTok 1.77% and Google Display 0.46%. A display CTR under 1% is normal, while a search CTR under 2% would be weak.'],['Why is my Display CTR below 1%?','Because the average is 0.46%. Display ads are seen while people do something else, so few click. Retargeting performs 3–10 times better than prospecting on the same format.']],
+ 'ecpm-calculator.html':[['What is a good eCPM?','It depends on format and country. Rewarded video in Tier 1 markets runs $9–$30, interstitials $5–$15 and banners under $1.50. Format moves eCPM more than any optimisation: a banner cannot earn rewarded-video rates.'],['Why does eCPM vary so much by country?','Advertiser demand differs by market. Rewarded-video eCPM in North America was $13.90 on iOS in the Appodeal 2025 report, against $3.75 in Latin America. Tier 1 traffic (US, UK, AU, CA) earns several times Tier 3 traffic.']],
+ 'roas-calculator.html':[['What is a good ROAS?','Blended ecommerce ROAS was 2.87x in 2025 (Triple Whale). By channel: Google Search 5.17x, Google Ads overall 3.52x, Meta 1.86x, TikTok 1.41x. A ROAS is only good against your margins: a 2x ROAS loses money on a low-margin product.'],['Why do ROAS benchmarks disagree?','They are platform-reported figures, and platforms over-attribute revenue by roughly 20–50% compared with incrementality testing. The Meta median is a 1.86x–2.19x band across sources, and different Triple Whale cuts report different TikTok figures.']],
+ 'cpm-to-cpc-calculator.html':[['How do I check my CPM to CPC conversion?','Use a publisher figure as a test. Gupta Media reported a Meta CPM of $10.02 with a 1.18% link CTR in December 2025; the formula gives $0.85, exactly the cost per link click Gupta published. If your numbers do not reproduce a known figure, check the CTR definition first.'],['Why is Search CPC so high if Search CPM looks low?','Search CPM is not low. At a $5.26 average CPC and 6.66% average CTR, the implied search CPM is about $350, because each 1,000 impressions produce about 67 clicks. Display CPM is $2.54 because its CTR is only 0.46%.']]
+};
 const definitions={cpm:[['spend','Ad spend','800'],['impressions','Ad impressions','160000'],['rate','CPM','5']],ecpm:[['revenue','Ad revenue','1200'],['impressions','Ad impressions','300000'],['rate','eCPM','4']],cpc:[['spend','Ad spend','500'],['clicks','Clicks','250'],['rate','CPC','2']],ctr:[['clicks','Clicks','500'],['impressions','Ad impressions','25000'],['rate','CTR (%)','2']],roas:[['revenue','Attributed revenue','2000'],['spend','Ad spend','500'],['rate','ROAS (multiple)','4']],conversion:[['cpc','CPC','0.5'],['ctr','CTR (%)','2'],['cpm','CPM','10']]};
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const url=p=>base+(p.file==='index.html'?'/':'/'+p.file);
 for(const p of pages){
  const fields=definitions[p.type], target=p.type==='conversion'?'cpc':'rate';
- const faq=[...p.faq];
+ const faq=[...p.faq,...(benchFaq[p.file]||[])];
  const schema=[{'@context':'https://schema.org','@type':'WebApplication','@id':url(p)+'#calculator',name:p.name,url:url(p),description:p.description,applicationCategory:'BusinessApplication',operatingSystem:'Any',browserRequirements:'Requires JavaScript',inLanguage:'en',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
  if(p.file!=='index.html')schema.push({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'CPM Calculator',item:base+'/'},{'@type':'ListItem',position:2,name:p.name,item:url(p)}]});
  const html=`<!DOCTYPE html>
@@ -69,6 +176,7 @@ for(const p of pages){
 <article><section><h2>${esc(p.name.replace(' Calculator',''))} formula and example</h2><div class="formula">${esc(p.formula)}</div><h3>Worked example</h3><p>${esc(p.example)}</p></section>
 <section><h2>How to use this calculator</h2><ol>${howtos[p.file].map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p>Blank inputs produce no result. Negative values and division by zero produce a clear message. Calculations run in your browser without an account.</p></section>
 <section><h2>${esc(p.specialTitle)}</h2><p>${esc(p.special)}</p>${p.source?`<p>Reference: <a href="${p.source[1]}">${esc(p.source[0])}</a>.</p>`:''}</section>
+${benchmarks[p.file]?`<section><h2>${esc(benchmarks[p.file].title)}</h2><p>${benchmarks[p.file].intro}</p><div class="table-wrap"><table><thead><tr><th>Benchmark</th><th>Value</th><th>Source</th><th>Period</th></tr></thead><tbody>${benchmarks[p.file].rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td><a href="${r[3]}">${esc(r[2])}</a></td><td>${esc(r[4])}</td></tr>`).join('')}</tbody></table></div>${benchmarks[p.file].note?`<p>${benchmarks[p.file].note}</p>`:''}</section>`:''}
 
 <section><h2>Frequently asked questions</h2>${faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
 <section><h2>Related advertising calculators</h2><div class="related">${related[p.file].map(([n,u])=>`<a href="${u}">${esc(n)}</a>`).join('')}</div></section>
