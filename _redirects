@@ -2,6 +2,19 @@
 /privacy-policy.html /privacy 301
 /privacy-policy /privacy 301
 /privacy-policy/ /privacy 301
+# Merged platform CPM pages (12 Dec 2026): content moved to homepage sections
+/youtube-cpm-calculator /#youtube-cpm 301
+/youtube-cpm-calculator.html /#youtube-cpm 301
+/youtube-cpm-calculator/ /#youtube-cpm 301
+/tiktok-cpm-calculator /#tiktok-cpm 301
+/tiktok-cpm-calculator.html /#tiktok-cpm 301
+/tiktok-cpm-calculator/ /#tiktok-cpm 301
+/facebook-ads-cpm-calculator /#facebook-ads-cpm 301
+/facebook-ads-cpm-calculator.html /#facebook-ads-cpm 301
+/facebook-ads-cpm-calculator/ /#facebook-ads-cpm 301
+/google-ads-cpm-calculator /#google-ads-cpm 301
+/google-ads-cpm-calculator.html /#google-ads-cpm 301
+/google-ads-cpm-calculator/ /#google-ads-cpm 301
 # Permanent canonical redirects for known HTML documents
 /about.html /about 301
 /about/ /about 301
@@ -31,10 +44,6 @@
 /ctv-ott-cpm/ /ctv-ott-cpm 301
 /ecpm-calculator.html /ecpm-calculator 301
 /ecpm-calculator/ /ecpm-calculator 301
-/facebook-ads-cpm-calculator.html /facebook-ads-cpm-calculator 301
-/facebook-ads-cpm-calculator/ /facebook-ads-cpm-calculator 301
-/google-ads-cpm-calculator.html /google-ads-cpm-calculator 301
-/google-ads-cpm-calculator/ /google-ads-cpm-calculator 301
 /index.html / 301
 /privacy.html /privacy 301
 /privacy/ /privacy 301
@@ -46,9 +55,5 @@
 /sitemap/ /sitemap 301
 /terms.html /terms 301
 /terms/ /terms 301
-/tiktok-cpm-calculator.html /tiktok-cpm-calculator 301
-/tiktok-cpm-calculator/ /tiktok-cpm-calculator 301
 /what-is-a-good-cpm.html /what-is-a-good-cpm 301
 /what-is-a-good-cpm/ /what-is-a-good-cpm 301
-/youtube-cpm-calculator.html /youtube-cpm-calculator 301
-/youtube-cpm-calculator/ /youtube-cpm-calculator 301
